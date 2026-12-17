@@ -1,0 +1,38 @@
+{
+  "population": 85000,
+  "waste_kg_per_person_day": 0.98,
+  "participation_pct": 45,
+  "sorting_pct": 70,
+  "materials": [
+    {
+      "name": "Paper & cardboard",
+      "share": 0.2,
+      "recovery": 0.85,
+      "co2_factor": 0.9
+    },
+    {
+      "name": "Plastic",
+      "share": 0.15,
+      "recovery": 0.55,
+      "co2_factor": 1.5
+    },
+    {
+      "name": "Glass",
+      "share": 0.07,
+      "recovery": 0.9,
+      "co2_factor": 0.3
+    },
+    {
+      "name": "Metal",
+      "share": 0.04,
+      "recovery": 0.92,
+      "co2_factor": 1.8
+    },
+    {
+      "name": "Organics (compost)",
+      "share": 0.48,
+      "recovery": 0.7,
+      "co2_factor": 0.5
+    }
+  ]
+}
