@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 472" font-family="system-ui,sans-serif">
+<rect width="880" height="472" fill="#070b12"/>
+<text x="40" y="48" fill="#eef4f8" font-size="26" font-weight="700">Recovered tonnes per year by material</text>
+<text x="40" y="76" fill="#9db0bd" font-size="15">ARA 1059 Recycling Lab · demo scenario · estimate</text>
+<text x="40" y="112" fill="#eef4f8" font-size="16">Paper & cardboard</text>
+<rect x="40" y="122" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="122" width="309" height="14" rx="7" fill="#2dd4bf"/>
+<text x="580" y="134" fill="#2dd4bf" font-size="16" font-weight="700">4159.0 t</text>
+<text x="40" y="176" fill="#eef4f8" font-size="16">Plastic</text>
+<rect x="40" y="186" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="186" width="145" height="14" rx="7" fill="#2dd4bf"/>
+<text x="580" y="198" fill="#2dd4bf" font-size="16" font-weight="700">1957.2 t</text>
+<text x="40" y="240" fill="#eef4f8" font-size="16">Glass</text>
+<rect x="40" y="250" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="250" width="119" height="14" rx="7" fill="#2dd4bf"/>
+<text x="580" y="262" fill="#2dd4bf" font-size="16" font-weight="700">1601.3 t</text>
+<text x="40" y="304" fill="#eef4f8" font-size="16">Metal</text>
+<rect x="40" y="314" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="314" width="76" height="14" rx="7" fill="#2dd4bf"/>
+<text x="580" y="326" fill="#2dd4bf" font-size="16" font-weight="700">1023.1 t</text>
+<text x="40" y="368" fill="#eef4f8" font-size="16">Organics (compost)</text>
+<rect x="40" y="378" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="378" width="520" height="14" rx="7" fill="#2dd4bf"/>
+<text x="580" y="390" fill="#2dd4bf" font-size="16" font-weight="700">7005.8 t</text>
+</svg>
